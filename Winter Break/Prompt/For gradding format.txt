@@ -1,0 +1,36 @@
+quiz graded and exported as a downloadable PDF:
+
+Prompt:
+Generate a downloadable PDF containing my complete quiz review and scoreboard. Include the following sections in a clean, easy-to-save layout:
+
+Scoreboard & Summary (Top of Page 1):
+
+Topic / Quiz Title and Date
+
+Total Questions
+
+Correct Answers
+
+Wrong Answers
+
+Final Score (e.g., X / Y) and Percentage (%)
+
+Pass / Needs Review status
+
+Detailed Question-by-Question Review:
+
+For every question, show:
+
+Question # and full question text
+
+My Answer (clearly marked as Correct ✓ or Wrong ✗)
+
+Correct Answer
+
+Brief Explanation (why the right answer is correct and why the wrong choice misses the mark)
+
+Weak Areas to Review:
+
+A short bullet list at the end summarizing the topics from my wrong answers that I should study next.
+
+Format it neatly with clear headings, color-coded badges (green for correct, red for wrong), and a printable layout so I can save it for future revision.

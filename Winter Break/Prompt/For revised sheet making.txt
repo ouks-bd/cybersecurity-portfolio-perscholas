@@ -1,0 +1,13 @@
+Generate a downloadable PDF study and revision sheet designed for a fast, high-retention morning review. Format it cleanly with bold headings, scannable layouts, and clear visual hierarchy using these exact sections:
+
+Key Concepts & Definitions: Break down every core term in plain language using crisp, one-line bullet points.
+
+Detailed Real-World Examples: For each major concept, provide a realistic workplace/SOC scenario (such as SIEM logs, firewall rules, cloud IAM policies, API tickets, or incident response steps) showing how it looks in practice.
+
+Common Exam Traps & Comparisons: Include a structured comparison table for easily confused terms with columns for: Term | What It Actually Does | When to Use It | Key Exam Clue to Spot.
+
+5-Minute Practice Check: Add 3 quick scenario-based multiple-choice questions with an answer key tucked at the bottom of the page.
+
+30-Second Morning Review: End with a bolded, 5-bullet cheat sheet summarizing the absolute must-remember takeaways right before starting study or exam time.
+
+Make the PDF printable, uncluttered, and easy to save for quick phone or desktop review.
